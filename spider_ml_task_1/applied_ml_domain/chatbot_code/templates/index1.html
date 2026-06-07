@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Academic RAG Assistant v2.1</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style1.css') }}">
+</head>
+<body>
+
+<canvas id="spider-canvas"></canvas>
+
+<div class="main-wrapper">
+    <div class="content-area">
+        <div class="container">
+            <header class="app-header">
+                <h1>Academic RAG Assistant v2.1 <span class="brain-icon">🧠🕸️</span></h1>
+                <p class="subtitle">A highly intelligent Multimodal RAG Engine </p>
+            </header>
+
+            <main>
+                <div class="input-card">
+                    <form id="search-form" class="search-box">
+                        <div class="input-container-inner">
+                            <div class="input-cell">
+                                <input type="text" id="question-input" name="question" placeholder="Ask a complex research question or look up a figure..." required>
+                            </div>
+                            <div class="button-cell">
+                                <button type="submit">Ask Papers</button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+
+                <section class="status-area">
+                    <div id="thinking-section">
+                        <div class="thinking-content">
+                            <div class="thinking-icon">🕷️</div>
+                            <div class="progress-wave"></div>
+                            <p class="thinking-text">Crawling through papers for facts & images...</p>
+                        </div>
+                    </div>
+                </section>
+
+                <section id="results-section">
+                    <div id="display-results-wrapper">
+                        <div id="dynamic-results">
+                            </div>
+                    </div>
+                </section>
+            </main>
+        </div>
+    </div>
+</div>
+
+<script src="{{ url_for('static', filename='script1.js') }}"></script>
+
+</body>
+</html>
